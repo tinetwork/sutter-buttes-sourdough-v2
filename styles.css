@@ -407,3 +407,13 @@ section[id],footer[id]{scroll-margin-top:150px}
 @media (max-width:680px){
   .watermark::before,.watermark-l::before{background-size:680px 680px,680px 680px;background-position:0 0,340px 340px}
 }
+
+/* Final stamp calibration (Martin, Dec 10): seals at header-logo size
+   (118px image / ~96px artwork), quantity doubled — 680px tiles. */
+.watermark::before,.watermark-l::before{
+  background-size:680px 680px,680px 680px;
+  background-position:0 0,340px 340px;
+}
+@media (max-width:680px){
+  .watermark::before,.watermark-l::before{background-size:500px 500px,500px 500px;background-position:0 0,250px 250px}
+}
