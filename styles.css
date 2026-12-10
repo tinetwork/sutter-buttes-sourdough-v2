@@ -346,3 +346,14 @@ section[id],footer[id]{scroll-margin-top:150px}
 .watermark::before{background-size:480px auto;opacity:.06}
 .watermark-l::before{background-position:left -90px center}
 @media (max-width:680px){.watermark-l::before{background-position:left -120px top 24px}}
+
+/* Measured correction (Dec 10): the seal's artwork fills only ~81% of its
+   image frame, so glyph math is done on rendered pixels — hero seal up to
+   640px so YUBA CITY matches the paragraph capitals; header seal up again. */
+.brand-logo-final{height:118px}
+.hero-seal{height:640px}
+@media (max-width:680px){
+  .brand-logo-final{height:84px}
+  .main-nav{top:112px}
+  .hero-seal{height:auto;width:min(430px,92vw)}
+}
