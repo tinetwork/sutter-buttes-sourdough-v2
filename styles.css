@@ -221,3 +221,9 @@ section[id]{scroll-margin-top:124px}
 .brand-name{font-family:"Fraunces",serif;font-weight:700;font-size:1.28rem;color:var(--ink);line-height:1.08;display:flex;flex-direction:column}
 .brand-name small{font-family:"Nunito Sans",sans-serif;font-size:.6rem;letter-spacing:.22em;font-weight:800;color:var(--muted);margin-top:.15rem}
 @media (max-width:680px){.brand-seal{height:48px}.brand-name{font-size:1.12rem}}
+
+/* Script wordmark matched to her hand-lettered logo (brush script) */
+.brand{flex-direction:column;align-items:flex-start;gap:.02rem;line-height:1.05}
+.brand-script{font-family:'Yellowtail',cursive;font-size:2.15rem;font-weight:400;color:var(--brown);line-height:1.15;padding-right:.35rem}
+.brand-sub{font-size:.6rem;letter-spacing:.24em;font-weight:800;color:var(--muted)}
+@media (max-width:680px){.brand-script{font-size:1.85rem}}
