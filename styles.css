@@ -227,3 +227,27 @@ section[id]{scroll-margin-top:124px}
 .brand-script{font-family:'Yellowtail',cursive;font-size:2.15rem;font-weight:400;color:var(--brown);line-height:1.15;padding-right:.35rem}
 .brand-sub{font-size:.6rem;letter-spacing:.24em;font-weight:800;color:var(--muted)}
 @media (max-width:680px){.brand-script{font-size:1.85rem}}
+
+/* === Brand match: her logo is black on white — the site now is too === */
+:root{--cream:#FAF8F3;--paper:#FFFFFF;--ink:#16130E;--brown:#16130E;--accent:#16130E;--accent-dark:#000000;--line:#E8E2D6;--muted:#5D574C;--card:#FFFFFF}
+::selection{background:#E9E2D2}
+.site-header{background:#FFFFFF}
+.brand{flex-direction:row;align-items:center;gap:0}
+.brand-logo-final{height:76px;width:auto;display:block}
+@media (max-width:680px){.brand-logo-final{height:58px}}
+.btn-primary:hover{background:#3A362C;border-color:#3A362C}
+.btn-ghost:hover{background:var(--cream)}
+.nav-cta:hover{background:#3A362C}
+.places th{background:#F1EBDD}
+.day-card.today{background:#F7F3E9}
+.hero-today{color:var(--ink)}
+.market-banner{background:#16130E;color:#F4EFE3}
+.market-banner h3{color:#FFFFFF}
+.site-footer{background:#16130E;color:#F4EFE3}
+.site-footer a{color:#FFFFFF}
+.social-icons.on-dark{color:#F4EFE3}
+.social-icons.on-dark a:hover{background:#FFFFFF;border-color:#FFFFFF;color:#16130E}
+.social-icons.on-light a:hover{background:#16130E;color:#FFFFFF}
+.verse{background:#16130E}
+.verse span{color:#CFC8B8}
+.shop-grid a:hover{background:#16130E;border-color:#16130E}
