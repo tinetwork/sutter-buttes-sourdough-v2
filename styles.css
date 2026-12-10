@@ -307,3 +307,24 @@ section[id]{scroll-margin-top:124px}
   .site-footer,.market-banner,.verse{border-top:1px solid #2C2C2C}
   @media (max-width:680px){.main-nav{background:var(--card)}}
 }
+
+/* === Transparent seal: lockup header + elegant watermarks === */
+.brand{flex-direction:row;align-items:center;gap:.85rem}
+.brand-logo-final{height:88px;width:auto}
+.brand-words{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:1.5rem;letter-spacing:.045em;color:var(--ink)}
+.brand-sub{font-size:.6rem;letter-spacing:.24em;color:var(--muted);font-weight:600;margin-top:.2rem}
+.hero-seal{mix-blend-mode:normal}
+.watermark{position:relative;overflow:hidden}
+.watermark::before{content:"";position:absolute;inset:0;background:url("logo-seal.png") no-repeat right -90px center/440px auto;opacity:.05;pointer-events:none}
+.watermark>.wrap{position:relative;z-index:1}
+@media (max-width:680px){
+  .brand-logo-final{height:64px}
+  .brand{gap:.6rem}
+  .brand-name{font-size:1.08rem}
+  .brand-sub{font-size:.5rem;letter-spacing:.18em}
+  .watermark::before{background-size:300px;background-position:right -120px top 24px}
+}
+@media (prefers-color-scheme:dark){
+  .watermark::before{filter:invert(1);opacity:.07}
+}
