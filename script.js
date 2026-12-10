@@ -38,7 +38,7 @@
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
     nav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") nav.classList.remove("open");
+      if (e.target.tagName === "A") { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
     });
   }
 })();

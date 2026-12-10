@@ -184,3 +184,11 @@ section[id]{scroll-margin-top:96px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
 @media (max-width:1100px){.main-nav{gap:1.05rem}}
+
+/* Verification fixes: opaque header, narrower mobile menu, readable table */
+.site-header{background:var(--paper)}
+@media (max-width:680px){
+  .main-nav{width:min(78vw,300px)}
+  .places td a{white-space:nowrap}
+}
+table.places{min-width:620px}
