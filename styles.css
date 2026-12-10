@@ -374,3 +374,14 @@ section[id],footer[id]{scroll-margin-top:150px}
 @media (prefers-color-scheme:dark){
   .watermark::before,.watermark-l::before{opacity:.06}
 }
+
+/* Stamp density halved (Martin, Dec 10: "too many stamps — reduce by at
+   least 50%"): tile 330px -> 480px, same two-layer offset, same faintness.
+   Stamp count per area drops to ~47% of the first version. */
+.watermark::before,.watermark-l::before{
+  background-size:480px 480px,480px 480px;
+  background-position:0 0,240px 240px;
+}
+@media (max-width:680px){
+  .watermark::before,.watermark-l::before{background-size:340px 340px,340px 340px;background-position:0 0,170px 170px}
+}
