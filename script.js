@@ -10,11 +10,16 @@
     6: []
   };
   var names = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  var today = new Date().getDay();
+  var now = new Date();
+  var today = now.getDay();
+  var md = (now.getMonth() + 1) * 100 + now.getDate();
+  var marketSeason = md >= 509 && md <= 929; // Farmers Market: May 9 – Sep 29
   var note = document.getElementById("today-note");
   if (note) {
-    if (today === 6) {
-      note.textContent = "It's Saturday — find us at the Yuba City Certified Farmers Market, 8 AM–noon (in season), or order direct for Monday's bake.";
+    if (today === 6 && marketSeason) {
+      note.textContent = "It's Saturday — find us at the Yuba City Certified Farmers Market, 8 AM–noon, or order direct for Monday's bake.";
+    } else if (today === 6) {
+      note.textContent = "It's Saturday — the Farmers Market is out of season (back May 9). Order direct for Monday's bake, or catch a Sunday drop at New Earth & Holiday Market.";
     } else if (spots[today].length) {
       note.textContent = "Fresh today (" + names[today] + "): " + spots[today].join(" · ");
     } else {
