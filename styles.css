@@ -357,3 +357,20 @@ section[id],footer[id]{scroll-margin-top:150px}
   .main-nav{top:112px}
   .hero-seal{height:auto;width:min(430px,92vw)}
 }
+
+/* Stamp field (Martin's idea, Dec 10): her seal stamped all over, hand-stamped
+   feel — two layers, one tilted, at tissue-paper opacity. Replaces the single
+   giant watermark. */
+.watermark::before,.watermark-l::before{
+  background-image:url("logo-seal.png"),url("logo-seal-rot.png");
+  background-size:330px 330px,330px 330px;
+  background-position:0 0,165px 165px;
+  background-repeat:repeat;
+  opacity:.05;
+}
+@media (max-width:680px){
+  .watermark::before,.watermark-l::before{background-size:235px 235px,235px 235px;background-position:0 0,118px 118px}
+}
+@media (prefers-color-scheme:dark){
+  .watermark::before,.watermark-l::before{opacity:.06}
+}
