@@ -179,3 +179,10 @@ table.places{width:100%;border-collapse:collapse;background:#fff;border:1px soli
 .nav-toggle{color:var(--ink)}
 .brand-logo{background:transparent;padding:0;border-radius:0;mix-blend-mode:multiply;height:76px}
 @media (max-width:680px){.brand-logo{height:58px}}
+
+/* Script wordmark in header; her full seal shown big in the hero */
+.brand{flex-direction:column;align-items:flex-start;gap:.05rem;line-height:1.05}
+.brand-script{font-family:'Great Vibes',cursive;font-size:2.05rem;font-weight:400;color:var(--brown)}
+.brand-sub{font-size:.6rem;letter-spacing:.24em;font-weight:800;color:var(--muted)}
+.hero-seal{height:195px;width:auto;mix-blend-mode:multiply;margin-bottom:.9rem}
+@media (max-width:680px){.hero-seal{height:155px}.brand-script{font-size:1.8rem}}
