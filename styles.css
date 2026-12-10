@@ -166,3 +166,16 @@ table.places{width:100%;border-collapse:collapse;background:#fff;border:1px soli
 /* Her logo in the header — white badge so it reads on the dark bar */
 .brand-logo{height:64px;width:auto;display:block;background:#fff;border-radius:10px;padding:4px 10px}
 @media (max-width:680px){.brand-logo{height:50px}}
+
+/* Keep the site in its own (light) colors even when the phone is in dark mode */
+:root{color-scheme:light}
+/* Light header (replaces the dark bar) so her logo blends seamlessly */
+.site-header{background:rgba(253,251,246,.97);border-bottom:1px solid var(--line)}
+.site-header .brand{color:var(--ink)}
+.site-header .brand small{color:var(--muted)}
+.site-header .main-nav a{color:var(--ink)}
+.site-header .main-nav a:hover{color:var(--accent-dark)}
+.site-header .nav-cta{color:#fff!important}
+.nav-toggle{color:var(--ink)}
+.brand-logo{background:transparent;padding:0;border-radius:0;mix-blend-mode:multiply;height:76px}
+@media (max-width:680px){.brand-logo{height:58px}}
