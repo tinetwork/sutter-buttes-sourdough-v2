@@ -395,3 +395,15 @@ section[id],footer[id]{scroll-margin-top:150px}
 @media (max-width:680px){
   .watermark::before,.watermark-l::before{background-size:680px 680px,680px 680px;background-position:0 0,340px 340px}
 }
+
+/* Stamps: same sparse count, but SMALL (Martin, Dec 10: "a lot smaller —
+   it's about seeing her logo in the background, not the small print").
+   Each 960px tile now carries one 210px seal; the rest is air. */
+.watermark::before,.watermark-l::before{
+  background-image:url("stamp-a.png"),url("stamp-b.png");
+  background-size:960px 960px,960px 960px;
+  background-position:0 0,480px 480px;
+}
+@media (max-width:680px){
+  .watermark::before,.watermark-l::before{background-size:680px 680px,680px 680px;background-position:0 0,340px 340px}
+}
