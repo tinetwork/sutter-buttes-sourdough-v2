@@ -385,3 +385,13 @@ section[id],footer[id]{scroll-margin-top:150px}
 @media (max-width:680px){
   .watermark::before,.watermark-l::before{background-size:340px 340px,340px 340px;background-position:0 0,170px 170px}
 }
+
+/* Stamp density to 25% of the halved version (Martin, Dec 10: "still too
+   much — bring it down to 25% of that"): tile 480px -> 960px. */
+.watermark::before,.watermark-l::before{
+  background-size:960px 960px,960px 960px;
+  background-position:0 0,480px 480px;
+}
+@media (max-width:680px){
+  .watermark::before,.watermark-l::before{background-size:680px 680px,680px 680px;background-position:0 0,340px 340px}
+}
