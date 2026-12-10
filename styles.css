@@ -271,3 +271,7 @@ section[id]{scroll-margin-top:124px}
 .site-footer{background:#141414;color:#F2F2F2}
 .verse{background:#141414}
 .verse span{color:#C9C9C9}
+
+/* Hero seal: a lot bigger — her logo leads the page */
+.hero-seal{height:315px;max-width:100%}
+@media (max-width:680px){.hero-seal{height:238px}}
