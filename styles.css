@@ -280,3 +280,30 @@ section[id]{scroll-margin-top:124px}
 .hero-seal{grid-column:1/-1;justify-self:center;height:385px;max-width:100%;margin-bottom:.2rem}
 .hero{padding-top:3rem}
 @media (max-width:680px){.hero-seal{height:265px}}
+
+/* Proper dark mode: when a phone/browser is set to dark, the site goes dark
+   ON PURPOSE — and her seal inverts to white line art so it melts into the
+   background instead of sitting in a white box. */
+@media (prefers-color-scheme:dark){
+  :root{--cream:#1B1B1B;--paper:#101010;--ink:#F2F2F2;--brown:#F2F2F2;--accent:#F2F2F2;--accent-dark:#FFFFFF;--line:#343434;--muted:#B5B5AF;--card:#171717;color-scheme:light dark}
+  .site-header{background:var(--paper)}
+  .brand-logo-final,.hero-seal{filter:invert(1);mix-blend-mode:normal}
+  .btn-primary{color:#111111}
+  .btn-primary:hover{background:#FFFFFF;border-color:#FFFFFF;color:#111111}
+  .nav-cta{color:#111111!important}
+  .nav-cta:hover{background:#FFFFFF}
+  .btn-ghost{color:var(--ink)}
+  .btn-ghost:hover{background:#1F1F1F}
+  .places th{background:#232323;color:var(--ink)}
+  table.places{background:var(--card)}
+  .day-card{background:var(--card)}
+  .day-card.today{background:#262626}
+  .on-menu-grid div{background:var(--card)}
+  .pantry-grid span{background:var(--card)}
+  .hero-photo{background:#1B1B1B}
+  .social-icons.on-light{color:var(--ink)}
+  .today-tag{background:#F2F2F2;color:#111111}
+  ::selection{background:#3A3A3A}
+  .site-footer,.market-banner,.verse{border-top:1px solid #2C2C2C}
+  @media (max-width:680px){.main-nav{background:var(--card)}}
+}
