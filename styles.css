@@ -162,3 +162,7 @@ table.places{width:100%;border-collapse:collapse;background:#fff;border:1px soli
 .social-icons.on-light a:hover{background:var(--brown);color:#F6EFE3}
 .social-icons.on-dark{color:#F5E9D3;justify-content:center;margin:.6rem 0 .2rem}
 .social-icons.on-dark a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Her logo in the header — white badge so it reads on the dark bar */
+.brand-logo{height:64px;width:auto;display:block;background:#fff;border-radius:10px;padding:4px 10px}
+@media (max-width:680px){.brand-logo{height:50px}}
