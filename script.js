@@ -28,7 +28,11 @@
   }
   document.querySelectorAll(".day-card").forEach(function (card) {
     var days = (card.getAttribute("data-days") || "").split(",").map(Number);
-    if (days.indexOf(today) !== -1) card.classList.add("today");
+    if (days.indexOf(today) !== -1) {
+      card.classList.add("today");
+      var h = card.querySelector("h3");
+      if (h) { var tag = document.createElement("span"); tag.className = "today-tag"; tag.textContent = "TODAY"; h.appendChild(tag); }
+    }
   });
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".main-nav");
@@ -36,9 +40,11 @@
     toggle.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      toggle.textContent = open ? "\u2715" : "\u2630";
     });
     nav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
+      if (e.target.tagName === "A") { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); toggle.setAttribute("aria-label", "Open menu"); toggle.textContent = "\u2630"; }
     });
   }
 })();

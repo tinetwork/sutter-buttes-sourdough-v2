@@ -192,3 +192,11 @@ section[id]{scroll-margin-top:96px}
   .places td a{white-space:nowrap}
 }
 table.places{min-width:620px}
+
+/* Verification round 2: uniform pills, tighter section rhythm, centered seal on mobile, real TODAY badge */
+.shop-grid{grid-auto-rows:1fr}
+.section{padding-top:3.6rem;padding-bottom:3.6rem}
+.hero-seal{display:block}
+.day-card.today h3::after{content:none}
+.today-tag{font-family:"Nunito Sans",sans-serif;font-size:.66rem;font-weight:800;letter-spacing:.12em;background:var(--accent);color:#fff;padding:.18rem .55rem;border-radius:999px;margin-left:.55rem;vertical-align:middle;white-space:nowrap}
+@media (max-width:680px){.hero-seal{margin-left:auto;margin-right:auto}}
