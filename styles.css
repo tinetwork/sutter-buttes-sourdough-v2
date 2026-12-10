@@ -261,3 +261,13 @@ section[id]{scroll-margin-top:124px}
 .site-footer{background:#141414;color:#F2F2F0}
 .verse{background:#141414}
 .today-tag{display:inline-block}
+
+/* TRUE neutral grays only (R=G=B) — exact match to her black-on-white logo */
+:root{--cream:#F5F5F5;--paper:#FFFFFF;--ink:#141414;--brown:#141414;--accent:#141414;--accent-dark:#000000;--line:#E3E3E3;--muted:#545454;--card:#FFFFFF}
+::selection{background:#E3E3E3}
+.places th{background:#EFEFEF}
+.day-card.today{background:#F2F2F2}
+.market-banner{background:#141414;color:#F2F2F2}
+.site-footer{background:#141414;color:#F2F2F2}
+.verse{background:#141414}
+.verse span{color:#C9C9C9}
