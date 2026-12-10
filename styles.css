@@ -328,3 +328,21 @@ section[id]{scroll-margin-top:124px}
 @media (prefers-color-scheme:dark){
   .watermark::before{filter:invert(1);opacity:.07}
 }
+
+/* === Size pass (Martin, Dec 10): subline carries the business — bigger;
+   header seal bigger; hero seal sized so YUBA CITY matches the body text === */
+.brand-logo-final{height:106px}
+.brand-sub{font-size:.8rem;letter-spacing:.18em;color:var(--ink);font-weight:700}
+.hero-seal{height:500px}
+section[id],footer[id]{scroll-margin-top:150px}
+@media (max-width:680px){
+  .brand-logo-final{height:78px}
+  .brand-sub{font-size:.62rem}
+  .main-nav{top:106px}
+  .hero-seal{height:auto;width:min(400px,88vw)}
+}
+
+/* Watermarks, wider + a touch stronger (Martin, Dec 10: "go a little more") */
+.watermark::before{background-size:480px auto;opacity:.06}
+.watermark-l::before{background-position:left -90px center}
+@media (max-width:680px){.watermark-l::before{background-position:left -120px top 24px}}
