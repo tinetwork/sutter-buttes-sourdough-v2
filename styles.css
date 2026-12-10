@@ -200,3 +200,9 @@ table.places{min-width:620px}
 .day-card.today h3::after{content:none}
 .today-tag{font-family:"Nunito Sans",sans-serif;font-size:.66rem;font-weight:800;letter-spacing:.12em;background:var(--accent);color:#fff;padding:.18rem .55rem;border-radius:999px;margin-left:.55rem;vertical-align:middle;white-space:nowrap}
 @media (max-width:680px){.hero-seal{margin-left:auto;margin-right:auto}}
+
+/* Verification round 3 (desktop): uniform pills, content-hugging menu cards, deeper anchor offset */
+section[id]{scroll-margin-top:124px}
+.menu-grid{align-items:start}
+.shop-grid a{min-height:4.4rem}
+@media (min-width:961px){.shop-grid{grid-template-columns:repeat(3,1fr)}}
