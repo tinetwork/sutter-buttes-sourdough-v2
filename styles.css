@@ -275,3 +275,8 @@ section[id]{scroll-margin-top:124px}
 /* Hero seal: a lot bigger — her logo leads the page */
 .hero-seal{height:315px;max-width:100%}
 @media (max-width:680px){.hero-seal{height:238px}}
+
+/* Seal spans the full hero, centered — as big as it wants to be */
+.hero-seal{grid-column:1/-1;justify-self:center;height:385px;max-width:100%;margin-bottom:.2rem}
+.hero{padding-top:3rem}
+@media (max-width:680px){.hero-seal{height:265px}}
